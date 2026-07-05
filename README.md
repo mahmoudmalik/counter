@@ -1,0 +1,2 @@
+# counter
+activate counter
